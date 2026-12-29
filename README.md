@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة card_generator للغة APL
 
 مكتبة card_generator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `card_generator`.
